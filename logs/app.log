@@ -1,0 +1,47 @@
+2026-06-07 14:58:24,013| INFO | Dataset Loaded with shape: (1025, 14),
+2026-06-07 15:05:15,672| INFO | Dataset Loaded with shape: (1025, 14),
+2026-06-07 15:05:15,709| INFO | Train shape: (869, 13), Test shape : (156, 13),
+2026-06-07 15:12:24,525| INFO | Dataset Loaded with shape: (1025, 14),
+2026-06-07 15:12:24,559| INFO | Train shape: (869, 13), Test shape : (156, 13),
+2026-06-07 15:12:26,316| INFO | Model training completed,
+2026-06-07 15:24:39,417| INFO | Dataset Loaded with shape: (1025, 14),
+2026-06-07 15:24:39,453| INFO | Train shape: (869, 13), Test shape : (156, 13),
+2026-06-07 15:24:41,930| INFO | Model training completed,
+2026-06-07 15:24:41,937| ERROR | Training Script Failed: name 'model' is not defined,
+Traceback (most recent call last):
+  File "C:\desktop\ml capstone project\ml heart prediction\backend\training.py", line 99, in train_model
+    y_train_pred=model.predict(x_train)
+                 ^^^^^
+NameError: name 'model' is not defined
+2026-06-07 15:25:44,957| INFO | Dataset Loaded with shape: (1025, 14),
+2026-06-07 15:25:45,000| INFO | Train shape: (869, 13), Test shape : (156, 13),
+2026-06-07 15:25:47,032| INFO | Model training completed,
+2026-06-07 15:25:47,294| INFO | Train accuracy: 0.9010| Recall: 0.9431| f1:0.9059,
+2026-06-07 15:25:47,295| INFO | Train accuracy: 0.8141| Recall: 0.8966| f1:0.9059,
+2026-06-07 15:25:47,305| INFO | Train Classification report:
+              precision    recall  f1-score   support
+
+           0       0.94      0.86      0.90       430
+           1       0.87      0.94      0.91       439
+
+    accuracy                           0.90       869
+   macro avg       0.90      0.90      0.90       869
+weighted avg       0.90      0.90      0.90       869
+,
+2026-06-07 15:25:47,323| INFO | Test Classification report:
+              precision    recall  f1-score   support
+
+           0       0.84      0.71      0.77        69
+           1       0.80      0.90      0.84        87
+
+    accuracy                           0.81       156
+   macro avg       0.82      0.80      0.81       156
+weighted avg       0.82      0.81      0.81       156
+,
+2026-06-07 15:25:47,853| INFO | Model saved to: C:\desktop\ml capstone project\ml heart prediction\model_dir\heart_disease_prediction_model.joblib,
+2026-06-07 15:25:47,853| INFO | Training scripts completed ,
+2026-06-07 23:37:55,778| INFO | Model loaded succusfully
+2026-06-07 23:37:56,040| INFO | Model provided a prediction: 1 , probability: 0.7361875042820852
+2026-06-07 23:56:34,710| INFO | Model loaded succusfully
+2026-06-08 00:03:27,931| INFO | Model loaded succusfully
+2026-06-08 01:01:26,789| INFO | Model provided a prediction: 1 , probability: 0.7707069379689151
